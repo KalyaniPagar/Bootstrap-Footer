@@ -1,0 +1,53 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Top Section */
+.top-section{
+    background-color: blueviolet;
+    color:white;
+    padding:70px 20px;
+}
+/* Social Icons */
+.social-icons i{
+    font-size:30px;
+    margin:15px;
+    cursor:pointer;
+}
+
+.social-icons i:hover{
+    color:#ffd700;
+}
+
+/* Footer */
+.main-footer{
+    background-color: blueviolet;
+    color:white;
+    padding:60px 20px;
+}
+
+.main-footer h3{
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.main-footer p{
+    cursor:pointer;
+    margin-bottom:12px;
+}
+
+.main-footer p:hover{
+    color:#ffd700;
+    padding-left:8px;
+}
+
+.footer-bottom{
+    background:#111;
+    color:#ddd;
+    text-align:center;
+    padding:15px;
+}
